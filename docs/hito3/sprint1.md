@@ -65,4 +65,4 @@ Sí, las 26 h caben en la capacidad real de 32 h (13 h cada uno, por debajo de s
 | Todas las tareas del sprint tienen estimación en horas y persona asignada | Sí |
 | Ninguna persona tiene más horas asignadas que su disponibilidad | Sí |
 | Las tareas bloqueadas por un permiso están en la columna «Bloqueada» | Sí (no hay ninguna tarea bloqueada) |
-| La docente tiene acceso al repositorio y al tablero | No (tiene acceso al repositorio; falta darle acceso al tablero) |
+| La docente tiene acceso al repositorio y al tablero | Solicitud pendiente de aceptar |
