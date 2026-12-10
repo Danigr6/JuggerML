@@ -9,8 +9,8 @@
 
 | Campo | Respuesta |
 |---|---|
-| Fechas del sprint (inicio – fin) | 11/01/2027 – 22/01/2027 |
-| Plataforma y enlace al tablero Kanban | GitHub Projects — _https://github.com/users/Danigr6/projects/1/views/1_ |
+| Fechas del sprint (inicio – fin) | 17/12/2026 – 30/12/2026 |
+| Plataforma y enlace al tablero Kanban | GitHub Projects — _https://github.com/users/Danigr6/projects/1_ |
 | Scrum Master durante este sprint | Daniel García Rodríguez |
 | Objetivo del sprint (una frase) | Dejar configurados el entorno de desarrollo y Firebase y que el usuario pueda registrarse, iniciar sesión y cerrarla en la aplicación. |
 
